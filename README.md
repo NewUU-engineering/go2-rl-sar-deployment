@@ -1,10 +1,10 @@
 # Go2 Real-Robot Deployment Guide — Low-Level Joint Control with rl_sar
 
-> **Author:** Seva (NUU Robotics Internship)  
-> **Date:** December 2026  
-> **Robot:** Unitree Go2  
-> **Framework:** [rl_sar](https://github.com/fan-ziqi/rl_sar) — Reinforcement Learning Sim-to-Real for quadruped robots  
-> **Policy tested:** `himloco` (pretrained low-level joint control locomotion policy)
+# go2-rl-sar-deployment: deploying walking policies on the Go2 with low-level joint control
+
+NewUU robotics internship, task "Go2: deploy walking policies on real Go2 with low-level joint control, following [rl_sar](https://github.com/fan-ziqi/rl_sar)". Assigned to: Sevinch Elmuradova, Ozodbek Azimurodov. 
+
+We deployed the HIMloco walking policy on our Unitree Go2 using rl_sar's low-level joint control pipeline — first in MuJoCo on a local machine, then on the real robot via the onboard Jetson Orin:
 
 ---
 
