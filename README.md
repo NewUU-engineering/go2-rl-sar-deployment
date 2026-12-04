@@ -1,5 +1,3 @@
-# Go2 Real-Robot Deployment Guide — Low-Level Joint Control with rl_sar
-
 # go2-rl-sar-deployment: deploying walking policies on the Go2 with low-level joint control
 
 NewUU robotics internship, task "Go2: deploy walking policies on real Go2 with low-level joint control, following [rl_sar](https://github.com/fan-ziqi/rl_sar)". Assigned to: Sevinch Elmuradova, Ozodbek Azimurodov. 
